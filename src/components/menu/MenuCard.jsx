@@ -1,7 +1,7 @@
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight, ShoppingBag } from "lucide-react";
 import { Link } from "react-router-dom";
 import { formatCurrency } from "../../utils/formatCurrency.js";
-import { createWhatsAppLink } from "../../utils/whatsappLink.js";
+import { grabOrderLink } from "../../utils/orderLinks.js";
 import Button from "../common/Button.jsx";
 
 function MenuCard({ menu }) {
@@ -51,12 +51,12 @@ function MenuCard({ menu }) {
             <ArrowRight aria-hidden="true" size={16} />
           </Button>
           <Button
-            href={createWhatsAppLink(menu.name)}
+            href={grabOrderLink}
             rel="noreferrer"
             size="sm"
             target="_blank"
           >
-            <MessageCircle aria-hidden="true" size={16} />
+            <ShoppingBag aria-hidden="true" size={16} />
             Order
           </Button>
         </div>

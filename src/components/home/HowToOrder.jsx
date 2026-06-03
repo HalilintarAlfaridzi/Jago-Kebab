@@ -1,4 +1,4 @@
-import { CheckCircle2, ClipboardList, MapPin, MessageCircle } from "lucide-react";
+import { CheckCircle2, ClipboardList, MapPin, ShoppingBag } from "lucide-react";
 import SectionTitle from "../common/SectionTitle.jsx";
 
 const steps = [
@@ -9,13 +9,13 @@ const steps = [
   },
   {
     title: "Klik Order",
-    description: "Tombol order otomatis menyiapkan format pesan WhatsApp.",
+    description: "Tombol order mengarahkan kamu ke halaman Grab.",
     icon: CheckCircle2,
   },
   {
-    title: "Chat WhatsApp",
-    description: "Isi jumlah, catatan pedas, nama, dan alamat atau ambil tempat.",
-    icon: MessageCircle,
+    title: "Buka Grab",
+    description: "Pilih item, jumlah, catatan pedas, dan alamat di aplikasi Grab.",
+    icon: ShoppingBag,
   },
   {
     title: "Ambil Pesanan",
@@ -31,7 +31,7 @@ function HowToOrder() {
         <SectionTitle
           description="Alurnya dibuat singkat supaya kamu tidak perlu login, checkout, atau isi form panjang."
           eyebrow="Cara Order"
-          title="Dari pilih menu sampai chat cuma beberapa klik"
+          title="Dari pilih menu sampai Grab cuma beberapa klik"
         />
         <div className="mt-8 grid gap-4 md:grid-cols-4">
           {steps.map((step, index) => {

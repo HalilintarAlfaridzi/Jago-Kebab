@@ -13,7 +13,7 @@ export const testimonials = [
     role: "Pekerja",
     rating: 5,
     comment:
-      "Order lewat WhatsApp cepat dibalas. Paket hematnya pas buat makan siang.",
+      "Order lewat Grab praktis. Paket hematnya pas buat makan siang.",
   },
   {
     id: 3,

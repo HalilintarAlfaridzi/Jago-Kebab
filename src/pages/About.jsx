@@ -1,9 +1,10 @@
-import { CheckCircle2, Flame, Leaf, MessageCircle } from "lucide-react";
+import { CheckCircle2, Flame, Leaf, ShoppingBag } from "lucide-react";
 import { useEffect } from "react";
 import Button from "../components/common/Button.jsx";
 import SectionTitle from "../components/common/SectionTitle.jsx";
+import { assetPath } from "../utils/assetPath.js";
+import { grabOrderLink } from "../utils/orderLinks.js";
 import { setPageTitle } from "../utils/pageTitle.js";
-import { createGeneralWhatsAppLink } from "../utils/whatsappLink.js";
 
 const commitments = [
   {
@@ -18,7 +19,7 @@ const commitments = [
   },
   {
     title: "Order simpel",
-    description: "Frontend-only, langsung WhatsApp, tidak perlu akun atau checkout.",
+    description: "Frontend-only, langsung Grab, tidak perlu akun website.",
     icon: CheckCircle2,
   },
 ];
@@ -41,22 +42,22 @@ function About() {
           <p className="mt-5 text-lg leading-8 text-stone-700">
             Kami fokus pada kebab lokal yang terasa penuh, mudah dipilih, dan
             gampang dipesan. Tidak ada proses ribet, cukup lihat menu, klik
-            order, lalu lanjut chat WhatsApp.
+            order, lalu lanjut ke Grab.
           </p>
           <Button
             className="mt-7"
-            href={createGeneralWhatsAppLink()}
+            href={grabOrderLink}
             rel="noreferrer"
             target="_blank"
           >
-            <MessageCircle aria-hidden="true" size={18} />
-            Tanya Menu Hari Ini
+            <ShoppingBag aria-hidden="true" size={18} />
+            Order via Grab
           </Button>
         </div>
         <img
           alt="Proses menyiapkan kebab JagoKebab"
           className="aspect-[4/3] w-full rounded-lg object-cover shadow-xl shadow-orange-950/10"
-          src="/images/gallery/proses-kebab.png"
+          src={assetPath("images/gallery/proses-kebab.png")}
         />
       </section>
 
@@ -73,7 +74,7 @@ function About() {
               seharusnya gampang ditemukan, gampang dibandingkan, dan gampang
               dipesan. Karena itu website ini tidak dibuat sebagai toko online
               penuh, tapi sebagai katalog promosi yang langsung mendorong order
-              lewat WhatsApp.
+              lewat Grab.
             </p>
             <p className="text-lg leading-8 text-stone-700">
               Dengan menu card, detail menu, promo, foto makanan, review, dan

@@ -1,7 +1,7 @@
-import { Menu, MessageCircle, ShoppingBag, X } from "lucide-react";
+import { Menu, ShoppingBag, X } from "lucide-react";
 import { useState } from "react";
 import { NavLink } from "react-router-dom";
-import { createGeneralWhatsAppLink } from "../../utils/whatsappLink.js";
+import { grabOrderLink } from "../../utils/orderLinks.js";
 import Button from "./Button.jsx";
 
 const navLinks = [
@@ -22,7 +22,7 @@ function linkClass({ isActive }) {
 
 function Navbar() {
   const [open, setOpen] = useState(false);
-  const orderLink = createGeneralWhatsAppLink();
+  const orderLink = grabOrderLink;
 
   return (
     <header className="sticky top-0 z-40 border-b border-stone-200 bg-white/95 backdrop-blur">
@@ -56,7 +56,7 @@ function Navbar() {
             target="_blank"
             variant="primary"
           >
-            <MessageCircle aria-hidden="true" size={18} />
+            <ShoppingBag aria-hidden="true" size={18} />
             Order Sekarang
           </Button>
         </div>
@@ -92,7 +92,7 @@ function Navbar() {
               target="_blank"
               onClick={() => setOpen(false)}
             >
-              <MessageCircle aria-hidden="true" size={18} />
+              <ShoppingBag aria-hidden="true" size={18} />
               Order Sekarang
             </Button>
           </div>

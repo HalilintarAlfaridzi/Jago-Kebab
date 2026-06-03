@@ -1,7 +1,7 @@
-import { BadgePercent, MessageCircle } from "lucide-react";
+import { BadgePercent, ShoppingBag } from "lucide-react";
 import { promos } from "../../data/promoData.js";
 import { formatCurrency } from "../../utils/formatCurrency.js";
-import { createPromoWhatsAppLink } from "../../utils/whatsappLink.js";
+import { grabOrderLink } from "../../utils/orderLinks.js";
 import Button from "../common/Button.jsx";
 
 function PromoHighlight() {
@@ -32,11 +32,11 @@ function PromoHighlight() {
           </div>
           <Button
             className="mt-7"
-            href={createPromoWhatsAppLink(promo.title)}
+            href={grabOrderLink}
             rel="noreferrer"
             target="_blank"
           >
-            <MessageCircle aria-hidden="true" size={18} />
+            <ShoppingBag aria-hidden="true" size={18} />
             Ambil Promo
           </Button>
         </div>

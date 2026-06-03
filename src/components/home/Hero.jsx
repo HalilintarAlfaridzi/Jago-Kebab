@@ -1,6 +1,7 @@
-import { ArrowRight, MessageCircle } from "lucide-react";
+import { ArrowRight, ShoppingBag } from "lucide-react";
 import Button from "../common/Button.jsx";
-import { createGeneralWhatsAppLink } from "../../utils/whatsappLink.js";
+import { assetPath } from "../../utils/assetPath.js";
+import { grabOrderLink } from "../../utils/orderLinks.js";
 
 function Hero() {
   return (
@@ -9,7 +10,7 @@ function Hero() {
         alt="Kebab jumbo JagoKebab dengan isian beef, sayuran, dan saus khas"
         className="absolute inset-0 -z-20 h-full w-full object-cover"
         fetchPriority="high"
-        src="/images/hero/jagokebab-hero.png"
+        src={assetPath("images/hero/jagokebab-hero.png")}
       />
       <div className="absolute inset-0 -z-10 bg-gradient-to-r from-stone-950 via-stone-950/75 to-stone-950/20" />
       <div className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-t from-stone-950 to-transparent" />
@@ -28,8 +29,8 @@ function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href={createGeneralWhatsAppLink()} rel="noreferrer" target="_blank">
-              <MessageCircle aria-hidden="true" size={19} />
+            <Button href={grabOrderLink} rel="noreferrer" target="_blank">
+              <ShoppingBag aria-hidden="true" size={19} />
               Order Sekarang
             </Button>
             <Button to="/menu" variant="secondary">

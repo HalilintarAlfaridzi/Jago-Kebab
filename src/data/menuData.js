@@ -1,3 +1,5 @@
+import { assetPath } from "../utils/assetPath.js";
+
 export const categories = [
   "Semua",
   "Kebab",
@@ -14,7 +16,7 @@ export const menus = [
     name: "Kebab Jumbo Beef",
     category: "Kebab",
     price: 18000,
-    image: "/images/menu/kebab-jumbo-beef.png",
+    image: assetPath("images/menu/kebab-jumbo-beef.png"),
     badge: "Best Seller",
     spicyLevel: "Medium",
     description:
@@ -30,7 +32,7 @@ export const menus = [
     name: "Kebab Chicken Cheese",
     category: "Kebab",
     price: 17000,
-    image: "/images/menu/kebab-chicken-cheese.png",
+    image: assetPath("images/menu/kebab-chicken-cheese.png"),
     badge: "Recommended",
     spicyLevel: "Mild",
     description:
@@ -46,7 +48,7 @@ export const menus = [
     name: "Kebab Spicy Lava",
     category: "Kebab",
     price: 19000,
-    image: "/images/menu/kebab-spicy-lava.png",
+    image: assetPath("images/menu/kebab-spicy-lava.png"),
     badge: "Spicy",
     spicyLevel: "Hot",
     description:
@@ -62,7 +64,7 @@ export const menus = [
     name: "Kebab Mini",
     category: "Kebab",
     price: 10000,
-    image: "/images/menu/kebab-jumbo-beef.png",
+    image: assetPath("images/menu/kebab-jumbo-beef.png"),
     badge: "Hemat",
     spicyLevel: "Mild",
     description:
@@ -78,7 +80,7 @@ export const menus = [
     name: "Burger Kebab",
     category: "Burger",
     price: 15000,
-    image: "/images/menu/burger-kebab.png",
+    image: assetPath("images/menu/burger-kebab.png"),
     badge: "New",
     spicyLevel: "Medium",
     description:
@@ -94,7 +96,7 @@ export const menus = [
     name: "Paket Kebab + Es Teh",
     category: "Paket Hemat",
     price: 22000,
-    image: "/images/promo/paket-duo-jago.png",
+    image: assetPath("images/promo/paket-duo-jago.png"),
     badge: "Paket Hemat",
     spicyLevel: "Custom",
     description:
@@ -110,7 +112,7 @@ export const menus = [
     name: "Es Teh Jago",
     category: "Minuman",
     price: 5000,
-    image: "/images/menu/es-teh.png",
+    image: assetPath("images/menu/es-teh.png"),
     badge: "Fresh",
     spicyLevel: "-",
     description:
@@ -126,7 +128,7 @@ export const menus = [
     name: "Extra Cheese",
     category: "Extra Topping",
     price: 4000,
-    image: "/images/menu/kebab-chicken-cheese.png",
+    image: assetPath("images/menu/kebab-chicken-cheese.png"),
     badge: "Add-on",
     spicyLevel: "-",
     description:

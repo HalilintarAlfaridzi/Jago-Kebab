@@ -1,14 +1,14 @@
 # JagoKebab
 
-JagoKebab adalah website promosi frontend-only untuk brand kebab lokal. Project ini dibuat untuk menampilkan brand makanan secara lebih profesional, memudahkan pelanggan melihat menu, dan mengarahkan order langsung ke WhatsApp tanpa backend, database, login, atau payment gateway.
+JagoKebab adalah website promosi frontend-only untuk brand kebab lokal. Project ini dibuat untuk menampilkan brand makanan secara lebih profesional, memudahkan pelanggan melihat menu, dan mengarahkan order langsung ke Grab tanpa backend, database, login, atau payment gateway.
 
-Website ini cocok untuk portfolio frontend karena punya struktur aplikasi yang realistis: landing page, katalog produk, detail produk dinamis, promo, galeri, kontak, search/filter, responsive layout, dan integrasi WhatsApp order.
+Website ini cocok untuk portfolio frontend karena punya struktur aplikasi yang realistis: landing page, katalog produk, detail produk dinamis, promo, galeri, kontak, search/filter, responsive layout, dan integrasi Grab order.
 
 ## Tujuan Project
 
 - Membuat brand kebab lokal terlihat lebih profesional.
 - Menampilkan menu, harga, badge, dan detail produk dengan jelas.
-- Mempermudah pelanggan melakukan order lewat WhatsApp.
+- Mempermudah pelanggan melakukan order lewat Grab.
 - Menjawab kebutuhan dasar user: lihat menu, cek harga, cek promo, lihat lokasi, dan kontak cepat.
 - Menjadi studi kasus frontend yang fokus pada user flow dan conversion.
 
@@ -17,7 +17,7 @@ Website ini cocok untuk portfolio frontend karena punya struktur aplikasi yang r
 Alur utama website:
 
 ```text
-Kenal brand -> lihat menu -> percaya -> klik order WhatsApp
+Kenal brand -> lihat menu -> percaya -> klik order Grab
 ```
 
 JagoKebab bukan e-commerce penuh. Fokusnya adalah promosi, katalog menu, dan CTA order yang cepat.
@@ -32,12 +32,12 @@ JagoKebab bukan e-commerce penuh. Fokusnya adalah promosi, katalog menu, dan CTA
 - Detail menu dinamis menggunakan slug.
 - Related menu di halaman detail.
 - Badge menu seperti Best Seller, Spicy, New, dan Paket Hemat.
-- Tombol order WhatsApp otomatis dengan template pesan.
-- Floating WhatsApp button.
-- Sticky WhatsApp CTA di mobile.
+- Tombol order mengarah ke Grab.
+- Floating Grab button.
+- Sticky Grab CTA di mobile.
 - Testimonial pelanggan.
 - Gallery responsive.
-- Contact page dengan WhatsApp, alamat, jam buka, sosial media, FAQ, dan Google Maps embed.
+- Contact page dengan Grab, alamat, jam buka, sosial media, FAQ, dan Google Maps embed.
 - Basic SEO melalui title dan meta description.
 - Responsive mobile-first layout.
 
@@ -76,7 +76,7 @@ src/
     common/
     home/
     menu/
-    whatsapp/
+    order/
   data/
     galleryData.js
     menuData.js
@@ -94,7 +94,7 @@ src/
     cn.js
     formatCurrency.js
     pageTitle.js
-    whatsappLink.js
+    orderLinks.js
   App.jsx
   index.css
   main.jsx
@@ -119,30 +119,18 @@ Contoh data menu:
 }
 ```
 
-## WhatsApp Order
+## Grab Order
 
-Order diarahkan ke WhatsApp menggunakan link otomatis dari utility:
-
-```text
-src/utils/whatsappLink.js
-```
-
-Format pesan order:
+Order diarahkan ke Grab menggunakan link dari utility:
 
 ```text
-Halo JagoKebab, saya mau pesan:
-
-Menu: Kebab Jumbo Beef
-Jumlah: 1
-Catatan:
-Nama:
-Alamat / Ambil di tempat:
+src/utils/orderLinks.js
 ```
 
-Nomor WhatsApp masih placeholder dan bisa diganti di:
+Link Grab masih placeholder dan bisa diganti di:
 
 ```js
-const phoneNumber = "6281234567890";
+export const grabOrderLink = "https://food.grab.com/id/id/";
 ```
 
 ## Cara Menjalankan
@@ -191,7 +179,7 @@ Project ini menunjukkan kemampuan:
 - Menerapkan search dan category filter.
 - Membuat UI responsive mobile-first.
 - Membuat CTA dan user flow yang conversion-oriented.
-- Mengintegrasikan WhatsApp order tanpa backend.
+- Mengintegrasikan Grab order tanpa backend.
 - Menyusun halaman promosi bisnis yang realistis.
 
 ## Batasan

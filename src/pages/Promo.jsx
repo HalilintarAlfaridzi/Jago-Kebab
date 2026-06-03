@@ -1,11 +1,11 @@
-import { BadgePercent, MessageCircle } from "lucide-react";
+import { BadgePercent, ShoppingBag } from "lucide-react";
 import { useEffect } from "react";
 import Button from "../components/common/Button.jsx";
 import SectionTitle from "../components/common/SectionTitle.jsx";
 import { promos } from "../data/promoData.js";
 import { formatCurrency } from "../utils/formatCurrency.js";
+import { grabOrderLink } from "../utils/orderLinks.js";
 import { setPageTitle } from "../utils/pageTitle.js";
-import { createPromoWhatsAppLink } from "../utils/whatsappLink.js";
 
 function Promo() {
   useEffect(() => {
@@ -59,11 +59,11 @@ function Promo() {
                 {promo.terms}
               </p>
               <Button
-                href={createPromoWhatsAppLink(promo.title)}
+                href={grabOrderLink}
                 rel="noreferrer"
                 target="_blank"
               >
-                <MessageCircle aria-hidden="true" size={18} />
+                <ShoppingBag aria-hidden="true" size={18} />
                 Ambil Promo
               </Button>
             </div>

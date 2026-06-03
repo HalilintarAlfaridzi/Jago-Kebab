@@ -1,4 +1,4 @@
-import { ArrowLeft, Flame, MessageCircle, Plus, Sparkles } from "lucide-react";
+import { ArrowLeft, Flame, Plus, ShoppingBag, Sparkles } from "lucide-react";
 import { useEffect } from "react";
 import { Link, useParams } from "react-router-dom";
 import Button from "../components/common/Button.jsx";
@@ -6,8 +6,8 @@ import SectionTitle from "../components/common/SectionTitle.jsx";
 import MenuCard from "../components/menu/MenuCard.jsx";
 import { getMenuBySlug, getRelatedMenus } from "../data/menuData.js";
 import { formatCurrency } from "../utils/formatCurrency.js";
+import { grabOrderLink } from "../utils/orderLinks.js";
 import { setPageTitle } from "../utils/pageTitle.js";
-import { createWhatsAppLink } from "../utils/whatsappLink.js";
 
 function MenuDetail() {
   const { slug } = useParams();
@@ -126,12 +126,12 @@ function MenuDetail() {
 
             <Button
               className="mt-7 w-full sm:w-auto"
-              href={createWhatsAppLink(menu.name)}
+              href={grabOrderLink}
               rel="noreferrer"
               size="lg"
               target="_blank"
             >
-              <MessageCircle aria-hidden="true" size={20} />
+              <ShoppingBag aria-hidden="true" size={20} />
               Order Menu Ini
             </Button>
           </div>

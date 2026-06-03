@@ -1,7 +1,7 @@
 import { Route, Routes } from "react-router-dom";
 import Footer from "./components/common/Footer.jsx";
 import Navbar from "./components/common/Navbar.jsx";
-import FloatingWhatsApp from "./components/whatsapp/FloatingWhatsApp.jsx";
+import FloatingGrabOrder from "./components/order/FloatingGrabOrder.jsx";
 import About from "./pages/About.jsx";
 import Contact from "./pages/Contact.jsx";
 import Gallery from "./pages/Gallery.jsx";
@@ -26,7 +26,7 @@ function App() {
         </Routes>
       </main>
       <Footer />
-      <FloatingWhatsApp />
+      <FloatingGrabOrder />
     </div>
   );
 }

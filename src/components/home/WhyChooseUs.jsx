@@ -22,7 +22,7 @@ const reasons = [
   },
   {
     title: "Order cepat",
-    description: "Klik tombol, chat WhatsApp, lalu tinggal konfirmasi pesanan.",
+    description: "Klik tombol, buka Grab, lalu lanjutkan pesanan.",
     icon: Clock,
     tone: "text-sky-800 bg-sky-100",
   },

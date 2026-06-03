@@ -3,30 +3,30 @@ import {
   HelpCircle,
   Instagram,
   MapPin,
-  MessageCircle,
   Music2,
+  ShoppingBag,
 } from "lucide-react";
 import { useEffect } from "react";
 import Button from "../components/common/Button.jsx";
 import SectionTitle from "../components/common/SectionTitle.jsx";
+import { grabOrderLink } from "../utils/orderLinks.js";
 import { setPageTitle } from "../utils/pageTitle.js";
-import { createGeneralWhatsAppLink } from "../utils/whatsappLink.js";
 
 const faqs = [
   {
-    question: "Apakah bisa pesan lewat WhatsApp?",
+    question: "Apakah bisa pesan lewat Grab?",
     answer:
-      "Bisa. Klik tombol order, nanti pesan otomatis terbuka di WhatsApp dan tinggal kamu lengkapi.",
+      "Bisa. Klik tombol order, nanti kamu diarahkan ke Grab untuk lanjut pesan.",
   },
   {
     question: "Apakah bisa ambil sendiri?",
     answer:
-      "Bisa. Kamu bisa chat dulu untuk konfirmasi menu, jumlah, dan estimasi waktu ambil.",
+      "Bisa kalau opsi pickup tersedia di Grab outlet kamu.",
   },
   {
     question: "Apakah ada paket hemat?",
     answer:
-      "Ada. Cek halaman Promo untuk melihat paket aktif dan langsung ambil lewat WhatsApp.",
+      "Ada. Cek halaman Promo untuk melihat paket aktif dan langsung order lewat Grab.",
   },
 ];
 
@@ -49,22 +49,22 @@ function Contact() {
         <div className="grid gap-4">
           <article className="rounded-lg border border-orange-100 bg-white p-6 shadow-sm">
             <span className="grid size-11 place-items-center rounded-full bg-green-100 text-green-700">
-              <MessageCircle aria-hidden="true" size={22} />
+              <ShoppingBag aria-hidden="true" size={22} />
             </span>
             <h2 className="heading-font mt-5 text-2xl font-extrabold text-stone-950">
-              WhatsApp
+              Grab
             </h2>
             <p className="mt-2 leading-7 text-stone-600">
-              Chat untuk order menu, ambil promo, atau tanya stok hari ini.
+              Order menu dan ambil promo langsung lewat Grab.
             </p>
             <Button
               className="mt-5"
-              href={createGeneralWhatsAppLink()}
+              href={grabOrderLink}
               rel="noreferrer"
               target="_blank"
             >
-              <MessageCircle aria-hidden="true" size={18} />
-              Chat Sekarang
+              <ShoppingBag aria-hidden="true" size={18} />
+              Order via Grab
             </Button>
           </article>
 

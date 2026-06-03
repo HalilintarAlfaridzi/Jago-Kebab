@@ -1,6 +1,6 @@
-import { Instagram, MapPin, MessageCircle, Music2, ShoppingBag } from "lucide-react";
+import { Instagram, MapPin, Music2, ShoppingBag } from "lucide-react";
 import { Link } from "react-router-dom";
-import { createGeneralWhatsAppLink } from "../../utils/whatsappLink.js";
+import { grabOrderLink } from "../../utils/orderLinks.js";
 
 const links = [
   { label: "Menu", to: "/menu" },
@@ -24,7 +24,7 @@ function Footer() {
           </Link>
           <p className="mt-4 max-w-md leading-7 text-stone-300">
             Kebab lokal modern dengan isian melimpah, saus khas, harga ramah,
-            dan order WhatsApp yang praktis.
+            dan order Grab yang praktis.
           </p>
         </div>
 
@@ -48,12 +48,12 @@ function Footer() {
           <div className="mt-4 grid gap-3 text-stone-300">
             <a
               className="focus-ring flex w-fit items-center gap-2 rounded transition hover:text-orange-300"
-              href={createGeneralWhatsAppLink()}
+              href={grabOrderLink}
               rel="noreferrer"
               target="_blank"
             >
-              <MessageCircle aria-hidden="true" size={18} />
-              WhatsApp Order
+              <ShoppingBag aria-hidden="true" size={18} />
+              Order via Grab
             </a>
             <span className="flex items-center gap-2">
               <MapPin aria-hidden="true" size={18} />
